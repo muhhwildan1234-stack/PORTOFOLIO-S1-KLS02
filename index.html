@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Wildan Maulana - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- PRELOADER 1-100% MINIMALIS (TANPA CARD) -->
+    <div class="site-preloader" id="site-preloader" aria-hidden="true">
+      <div class="preloader-inner">
+        <div class="preloader-logo">Muhammad Wildan<span>.</span></div>
+        <div class="preloader-role">Junior Web Developer &amp; Designer</div>
+
+        <div class="preloader-percent-row">
+          <span class="preloader-status" id="preloader-status"
+            >Memuat halaman...</span
+          >
+          <span class="preloader-percent" id="preloader-percent">1%</span>
+        </div>
+
+        <div class="preloader-track">
+          <div class="preloader-fill" id="preloader-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">Muhammad Wildan<span>.</span></a>
+        <nav class="nav-menu" id="nav-menu" aria-label="Navigasi Utama">
+          <a href="#home" class="nav-link active">Home</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#works" class="nav-link">Works</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Buka atau tutup menu navigasi"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-text">
+          <h1>Junior Web<br />Developer &amp; Designer</h1>
+          <div class="hero-author">
+            <h2>Muhammad Wildan Maulana</h2>
+            <p id="rotating-role">Junior Developer</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-slot">
+            <img
+              src="assets/motor_crop.png"
+              alt="Showcase Utama Muhammad Wildan Maulana"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'flex';
+              "
+            />
+            <div class="upload-placeholder" style="display: none">
+              <i data-lucide="image"></i>
+              <span>Siap diisi foto utama Anda<br />(assets/miruu2.png)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="hero-caption">
+        Building modern web applications with clean code, responsive layouts,
+        and structured development workflow.
+      </p>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <h2 class="section-heading">ABOUT</h2>
+        <div class="about-grid">
+          <div class="about-photo-wrapper">
+            <div class="dark-backdrop"></div>
+            <div class="profile-photo-box">
+              <img
+                src="assets/aa tamvan.jpeg"
+                alt="Foto Profil Muhammad Wildan Maulana"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="upload-placeholder light" style="display: none">
+                <i data-lucide="user"></i>
+                <span>Foto Profil Anda<br />(images/profile-wildan.jpg)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-details">
+            <p class="about-bio">
+              Hello everyone! My name is Muhammad Wildan Maulana. I am a junior
+              developer currently learning the fundamentals of programming,
+              including Python, JavaScript, Tailwind CSS, HTML5, and Django.
+              Welcome to my portfolio website—let’s connect further through my
+              social media accounts or other platforms!
+            </p>
+
+            <div class="about-block">
+              <h3>Role &amp; Capabilities</h3>
+              <ul>
+                <li>Frontend Web Development</li>
+                <li>Responsive UI/UX Implementation</li>
+                <li>Backend Fundamentals with Django</li>
+                <li>Clean &amp; Maintainable Code</li>
+                <li>Automotive & Motorcycle</li>
+                <li>Learning & Self Development</li>
+              </ul>
+            </div>
+
+            <div class="about-block">
+              <h3>Tools</h3>
+              <ul>
+                <li>Python</li>
+                <li>JavaScript</li>
+                <li>HTML5</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION (01-04) -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="section-heading">SKILLS</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-top">
+              <span class="skill-number">01</span>
+              <i data-lucide="file-code-2" class="skill-icon"></i>
+            </div>
+            <h3>HTML 5</h3>
+            <p>
+              Menyusun struktur halaman web semantik, aksesibel, dan teroptimasi
+              untuk mesin pencari modern.
+            </p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-top">
+              <span class="skill-number">02</span>
+              <i data-lucide="palette" class="skill-icon"></i>
+            </div>
+            <h3>CSS 3</h3>
+            <p>
+              Merancang tata letak responsif menggunakan Flexbox, Grid, serta
+              animasi transisi yang halus.
+            </p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-top">
+              <span class="skill-number">03</span>
+              <i data-lucide="terminal" class="skill-icon"></i>
+            </div>
+            <h3>Python</h3>
+            <p>
+              Mengembangkan logika pemrograman backend, otomasi skrip, serta
+              dasar framework web Django.
+            </p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-top">
+              <span class="skill-number">04</span>
+              <i data-lucide="braces" class="skill-icon"></i>
+            </div>
+            <h3>Tailwind CSS + JS</h3>
+            <p>
+              Membangun antarmuka cepat dengan utility-first CSS serta
+              interaktivitas dinamis menggunakan JavaScript.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS SECTION (TERPADU + FILTER KATEGORI + SEARCH) -->
+    <section id="works" class="works-section">
+      <div class="work-showcase dark-theme">
+        <div class="container">
+          <div class="works-top-bar">
+            <div>
+              <h2 class="section-heading works-heading-light">
+                WORKS &amp; PROJECTS
+              </h2>
+              <p class="works-subtitle">
+                Kumpulan proyek web, kitab mulazamah, bahasa Arab &amp;
+                Al-Qur'an, serta bahasa Inggris. Tekan
+                <kbd class="kbd-hint">/</kbd> untuk mencari cepat.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="btn-add-english"
+              id="open-english-modal-btn"
+            >
+              <i data-lucide="plus" class="inline-icon"></i> + Tambah / Edit
+              Card Bahasa Inggris
+            </button>
+          </div>
+
+          <div class="works-controls-row">
+            <div
+              class="filter-tabs"
+              role="tablist"
+              aria-label="Filter Kategori Karya"
+            >
+              <button type="button" class="filter-tab active" data-filter="all">
+                Semua
+              </button>
+              <button type="button" class="filter-tab" data-filter="web-django">
+                Web &amp; Django
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-filter="kitab-mulazamah"
+              >
+                Kitab Mulazamah
+              </button>
+              <button type="button" class="filter-tab" data-filter="arab-quran">
+                Bahasa Arab &amp; Al-Qur'an
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                data-filter="bahasa-inggris"
+              >
+                Bahasa Inggris
+              </button>
+            </div>
+
+            <div class="works-search-box">
+              <i data-lucide="search" class="works-search-icon"></i>
+              <input
+                type="search"
+                id="works-search-input"
+                class="works-search-input"
+                placeholder="Cari proyek, kitab, atau topik..."
+                aria-label="Cari proyek, kitab, atau topik"
+              />
+              <button
+                type="button"
+                id="works-search-clear"
+                class="works-search-clear"
+                aria-label="Hapus kata kunci pencarian"
+                title="Bersihkan pencarian"
+              >
+                &times;
+              </button>
+            </div>
+          </div>
+
+          <div class="works-cards-grid" id="works-cards-grid"></div>
+        </div>
+      </div>
+
+      <div class="work-showcase light-theme">
+        <div class="container">
+          <div class="showcase-layout styling-layout">
+            <div class="showcase-main">
+              <h3 class="showcase-title dark-text">Motorcycle Styling Parts</h3>
+              <div class="photo-frame light-frame">
+                <img
+                  src="assets/m rem.png"
+                  alt="Styling Part 1"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <div class="upload-placeholder light" style="display: none">
+                  <i data-lucide="camera"></i>
+                  <span>Foto Karya 6<br />(images/work-6.jpg)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="styling-right-grid">
+              <div class="photo-frame light-frame span-two">
+                <img
+                  src="assets/b titanium.png"
+                  alt="Styling Part 2"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <div class="upload-placeholder light" style="display: none">
+                  <i data-lucide="camera"></i>
+                  <span>Foto Karya 7<br />(images/work-7.jpg)</span>
+                </div>
+              </div>
+              <div class="photo-frame light-frame tall-right">
+                <img
+                  src="assets/gtw1.png"
+                  alt="Styling Part 3"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <div class="upload-placeholder light" style="display: none">
+                  <i data-lucide="camera"></i>
+                  <span>Foto Karya 8<br />(images/work-8.jpg)</span>
+                </div>
+              </div>
+              <div class="photo-frame light-frame">
+                <img
+                  src="assets/gtw2.png"
+                  alt="Styling Part 4"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <div class="upload-placeholder light" style="display: none">
+                  <i data-lucide="camera"></i>
+                  <span>Foto Karya 9<br />(images/work-9.jpg)</span>
+                </div>
+              </div>
+              <div class="photo-frame light-frame">
+                <img
+                  src="assets/v bintang.png"
+                  alt="Styling Part 5"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <div class="upload-placeholder light" style="display: none">
+                  <i data-lucide="camera"></i>
+                  <span>Foto Karya 10<br />(images/work-10.jpg)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION (5 Foto) -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="gallery-header">
+          <h2 class="gallery-title">Gallery</h2>
+          <p class="gallery-subtitle">
+            Koleksi dokumentasi hal-hal randomm
+          </p>
+        </div>
+
+        <div class="gallery-grid-5">
+          <div class="gallery-card">
+            <div class="gallery-item">
+              <img
+                src="assets/ngtr gembel.jpeg"
+                alt="Gallery 1"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="upload-placeholder" style="display: none">
+                <i data-lucide="image-plus"></i>
+                <span>Foto ri 1<br />(images/gallery-1.jpg)</span>
+              </div>
+            </div>
+            <p class="gallery-part-note">
+              Mainn amaa zahronnnn
+         
+             
+            </p>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-item">
+              <img
+                src="assets/laki2 brengsek.jpeg"
+                alt="Gallery 2"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="upload-placeholder" style="display: none">
+                <i data-lucide="image-plus"></i>
+                <span>Foto Galeri 2<br />(images/gallery-2.jpg)</span>
+              </div>
+            </div>
+            <p class="gallery-part-note">
+              Dua cowo bingunngg yang lagi mikirin nanti kalo gede mau jadi apa.
+            </p>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-item">
+              <img
+                src="assets/minimal 2 lah bosq.jpeg"
+                alt="Gallery 3"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="upload-placeholder" style="display: none">
+                <i data-lucide="image-plus"></i>
+                <span>Foto Galeri 3<br />(images/gallery-3.jpg)</span>
+              </div>
+            </div>
+            <p class="gallery-part-note">
+             Minimallll duaa lahh bosQuuuuu🫢🤙
+            </p>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-item">
+              <img
+                src="assets/rockett.jpeg"
+                alt="Gallery 4"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="upload-placeholder" style="display: none">
+                <i data-lucide="image-plus"></i>
+                <span>Foto Galeri 4<br />(images/gallery-4.jpg)</span>
+              </div>
+            </div>
+            <p class="gallery-part-note">
+              Beliii Rockett chikennnnn🚀 samaa diksss🫢
+            </p>
+          </div>
+
+          <div class="gallery-card">
+            <div class="gallery-item">
+              <img
+                src="assets/dat.jpeg"
+                alt="Gallery 5"
+                onerror="
+                  this.style.display = 'none';
+                  this.nextElementSibling.style.display = 'flex';
+                "
+              />
+              <div class="upload-placeholder" style="display: none">
+                <i data-lucide="image-plus"></i>
+                <span>Foto Galeri 5<br />(images/gallery-5.jpg)</span>
+              </div>
+            </div>
+            <p class="gallery-part-note">
+              P balap, btw nih nabunggg nya 3 bulannn woiiii😅😭😭
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="info-card">
+            <span class="card-label">OWNER</span>
+            <div class="owner-profile">
+              <div class="owner-avatar">
+                <img
+                  src="assets/aa tamvan.jpeg"
+                  alt="Muhammad Wildan Maulana"
+                  onerror="this.style.display = 'none'"
+                />
+              </div>
+              <div>
+                <h4>Muhammad Wildan Maulana</h4>
+                <p>
+                  <i data-lucide="map-pin" class="inline-icon"></i> Indonesia
+                </p>
+              </div>
+            </div>
+            <div class="owner-actions">
+              <a href="#about" class="btn-primary">Follow</a>
+              <a href="muhhwildan1234@gmail.com" class="btn-secondary">
+                <i data-lucide="mail" class="inline-icon"></i> Hire / Contact
+              </a>
+              <button
+                type="button"
+                class="btn-copy-email"
+                id="copy-email-btn"
+                data-email="muhhwildan1234@gmail.com"
+              >
+                <i data-lucide="copy" class="inline-icon"></i>
+                <span id="copy-email-label"
+                  >Salin Email (wildan@example.com)</span
+                >
+              </button>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <span class="card-label">CREATIVE FIELDS</span>
+            <div class="creative-fields">
+              <div class="field-banner">Web Development</div>
+              <div class="field-banner">Frontend &amp; UI Design</div>
+            </div>
+
+            <div class="tags-wrapper">
+              <span class="tag-pill">html5</span>
+              <span class="tag-pill">css3</span>
+              <span class="tag-pill">javascript</span>
+              <span class="tag-pill">python</span>
+              <span class="tag-pill">tailwind css</span>
+              <span class="tag-pill">django</span>
+              <span class="tag-pill">portfolio</span>
+            </div>
+
+            <div class="study-notes-box">
+              <div class="study-notes-header">
+                <span class="card-label" style="margin-bottom: 0"
+                  >CATATAN BELAJAR CEPAT</span
+                >
+                <span class="study-notes-status" id="study-notes-status"
+                  >Tersimpan otomatis</span
+                >
+              </div>
+              <textarea
+                id="study-notes-input"
+                class="study-notes-input"
+                rows="3"
+                placeholder="Tulis target belajar hari ini (contoh: latihan Django model, murojaah Juz 30, atau speaking)..."
+                aria-label="Catatan belajar cepat"
+              ></textarea>
+              <div class="study-notes-actions">
+                <button
+                  type="button"
+                  class="study-note-mini-btn"
+                  id="copy-notes-btn"
+                >
+                  Salin Catatan
+                </button>
+                <button
+                  type="button"
+                  class="study-note-mini-btn study-note-mini-btn--danger"
+                  id="clear-notes-btn"
+                >
+                  Hapus
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          Dirancang dan dibangun oleh Muhammad Wildan Maulana • © 2026
+        </p>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Pratinjau Gambar"
+    >
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Tutup pratinjau"
+      >
+        &times;
+      </button>
+      <button
+        type="button"
+        class="lightbox-nav lightbox-prev"
+        id="lightbox-prev"
+        aria-label="Gambar sebelumnya"
+      >
+        &#8249;
+      </button>
+      <div class="lightbox-stage">
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Preview" />
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+      <button
+        type="button"
+        class="lightbox-nav lightbox-next"
+        id="lightbox-next"
+        aria-label="Gambar berikutnya"
+      >
+        &#8250;
+      </button>
+    </div>
+
+    <!-- MODAL / DRAWER DETAIL KITAB MULAZAMAH -->
+    <div
+      class="modal-backdrop"
+      id="kitab-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="kitab-modal-title"
+    >
+      <div class="modal-panel kitab-panel">
+        <div class="modal-header">
+          <div>
+            <span class="modal-kicker">KITAB MULAZAMAH</span>
+            <h3 id="kitab-modal-title">Judul Kitab</h3>
+          </div>
+          <button
+            type="button"
+            class="modal-close-btn"
+            id="kitab-modal-close"
+            aria-label="Tutup detail kitab"
+          >
+            &times;
+          </button>
+        </div>
+        <p class="modal-desc" id="kitab-modal-desc"></p>
+        <div class="marhalah-list" id="kitab-marhalah-list"></div>
+        <div class="modal-footer-actions">
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            id="kitab-pdf-btn"
+          >
+            <i data-lucide="file-text" class="inline-icon"></i> Buka PDF Kitab
+          </a>
+          <button type="button" class="btn-ghost" id="kitab-modal-done">
+            Tutup
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL TAMBAH / EDIT CARD BAHASA INGGRIS -->
+    <div
+      class="modal-backdrop"
+      id="english-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="english-modal-title"
+    >
+      <div class="modal-panel english-panel">
+        <div class="modal-header">
+          <div>
+            <span class="modal-kicker"
+              >BAHASA INGGRIS • ENGLISH ASSIGNMENTS</span
+            >
+            <h3 id="english-modal-title">Kelola Card Bahasa Inggris</h3>
+          </div>
+          <button
+            type="button"
+            class="modal-close-btn"
+            id="english-modal-close"
+            aria-label="Tutup form bahasa Inggris"
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="english-existing-bar">
+          <label for="english-select-card"
+            >Pilih Card untuk Diedit atau Buat Baru:</label
+          >
+          <div class="english-select-row">
+            <select id="english-select-card"></select>
+            <button type="button" class="btn-ghost" id="english-new-btn">
+              + Card Baru
+            </button>
+            <button
+              type="button"
+              class="btn-danger-outline"
+              id="english-delete-btn"
+            >
+              Hapus
+            </button>
+          </div>
+        </div>
+
+        <form id="english-form" class="english-form">
+          <input type="hidden" id="eng-id" />
+          <div class="form-group">
+            <label for="eng-title">Judul Assignment</label>
+            <input
+              type="text"
+              id="eng-title"
+              placeholder="Contoh: English Assignment 01 - Presentation"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="eng-topic">Topik / Materi</label>
+            <input
+              type="text"
+              id="eng-topic"
+              placeholder="Contoh: Speaking, Essay, Grammar, atau Daily Report"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="eng-desc">Deskripsi / Ringkasan Tugas</label>
+            <textarea
+              id="eng-desc"
+              rows="3"
+              placeholder="Tuliskan detail tugas Bahasa Inggris Anda..."
+              required
+            ></textarea>
+          </div>
+          <div class="form-group">
+            <label for="eng-link"
+              >Link Tugas / Dokumen / Video (Opsional)</label
+            >
+            <input type="url" id="eng-link" placeholder="https://..." />
+          </div>
+          <input
+            type="file"
+            id="english-import-file"
+            accept="application/json,.json"
+            style="display: none"
+          />
+          <div class="modal-footer-actions">
+            <button type="button" class="btn-ghost" id="english-import-btn">
+              Import JSON
+            </button>
+            <button type="button" class="btn-ghost" id="english-export-btn">
+              Export JSON
+            </button>
+            <button type="button" class="btn-ghost" id="english-reset-btn">
+              Reset Template
+            </button>
+            <button type="submit" class="btn-primary">Simpan Card</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
